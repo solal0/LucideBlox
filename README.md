@@ -24,9 +24,9 @@ local LucideBlox = loadstring(game:HttpGet("https://github.com/solal0/LucideBlox
 local image = LucideBlox.GetImage("settings")
 ```
 
-Use the icon's Lucide name in kebab-case. Browse the [Lucide icon library](https://lucide.dev/icons/) to find icon names.
-
-`GetImage` returns Roblox `Content` suitable for `ImageLabel.ImageContent` or `ImageButton.ImageContent`.
+- Browse the [Lucide icon library](https://lucide.dev/icons/) to find icon names.
+- You must enable Experience Settings > Allow Mesh / Image APIs in order for EditableImages to work.
+- `GetImage` returns Roblox `Content` suitable for `ImageLabel.ImageContent` or `ImageButton.ImageContent`.
 
 ## Updates
 
@@ -34,9 +34,9 @@ I intend to keep LucideBlox as close to the upstream Lucide project as possible,
 
 ## Credits
 
-* [frappedevs/lucideblox](https://github.com/frappedevs/lucideblox) — original project and inspiration.
-* [lucide-icons/lucide](https://github.com/lucide-icons/lucide) — original icon library.
-* [solal0/I2B64](https://github.com/solal0/I2B64) — image-to-Lua conversion tool.
+* [frappedevs/lucideblox](https://github.com/frappedevs/lucideblox), original project and inspiration.
+* [lucide-icons/lucide](https://github.com/lucide-icons/lucide), original icon library.
+* [solal0/I2B64](https://github.com/solal0/I2B64), image-to-Lua conversion tool.
 
 ## License
 
